@@ -1,5 +1,19 @@
+let running = true;
+
+function addBook() {
+
+}
+
+function listBooks() {
+
+}
+
+function markAsRead() {
+    
+}
+
 while(running) {
-    const choice = prompt(`
+    const choice = prompt (`
         Book Tracker
         1. Add Book
         2. List Books
@@ -13,7 +27,7 @@ while(running) {
             break;
 
         case "2":
-            ListBooks();
+            listBooks();
             break;
 
         case "3":
