@@ -1,15 +1,30 @@
 let running = true;
+const books = [];
 
 function addBook() {
+    const title = prompt("Enter the title of the book here:");
+    const author = prompt("Enter the authors name:");
+
+    const book = {
+        title: title,
+        author: author
+
+    }
+
+    books.push(book);
+    console.log("Book added");
 
 }
 
 function listBooks() {
-
+    console.log(books);
 }
 
 function markAsRead() {
-    
+    const book = books.find(book => book.title === title);
+    if (book) {
+        book.isread = true;
+    }
 }
 
 while(running) {
